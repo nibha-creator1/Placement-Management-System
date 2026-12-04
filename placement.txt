@@ -1,0 +1,7 @@
+Application ID: APP001
+Student ID: DSCE001
+Company ID: COMP001
+Job Role: Software Engineer
+Application Date: 2026-12-04
+Application Status: Pending
+Eligibility Verified: Yes
