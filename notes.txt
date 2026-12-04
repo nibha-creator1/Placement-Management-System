@@ -1,0 +1,7 @@
+PROJECT NOTES
+
+1. Student profiles must contain accurate academic details.
+2. Company information must be updated regularly.
+3. Students must satisfy eligibility criteria before applying.
+4. Application status should be tracked throughout recruitment.
+5. All project changes must be maintained using Git version control.
