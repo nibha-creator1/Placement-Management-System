@@ -1,0 +1,7 @@
+Company ID: COMP001
+Company Name: TechNova Solutions
+Industry: Information Technology
+Location: Bangalore
+Job Role: Software Engineer
+Required CGPA: 7.5
+Open Positions: 12
