@@ -1,0 +1,7 @@
+Student ID: DSCE001
+Name: Rahul Sharma
+Department: Computer Science and Engineering
+Year: 3
+CGPA: 8.7
+Eligibility Status: Eligible
+Skills: C++, Python, Java
